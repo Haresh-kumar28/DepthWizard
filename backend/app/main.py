@@ -12,6 +12,8 @@ from app.api.routes import router as api_router
 from app.services.project_manager import ProjectManager
 from app.services.job_manager import JobManager
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 # Application state
